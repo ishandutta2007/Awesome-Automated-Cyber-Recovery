@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cohesity Automated Workflows & Cyber Recovery Runbooks](https://cohesity.com)**  
-
-  Enterprise cyber recovery orchestration platform providing automated runbooks, clean-room isolation (RecoveryAgent), threat intelligence snapshot scanning, and one-click multi-tier workload restoration.
-
-
-
-- **[Rubrik Security Cloud (Orchestrated Application Recovery)](https://rubrik.com)**  
-
-  Zero-trust data security and cyber resilience platform featuring blueprint-driven recovery orchestration, preemptive clean recovery point identification, and isolated recovery environments.
-
-
-
-- **[Veeam Recovery Orchestrator](https://veeam.com)**  
-
-  Automated disaster and cyber recovery orchestration engine offering one-click site failover, automated SureBackup clean-room malware verification, and dynamic compliance documentation.
-
-
-
-- **[Commvault Cloud & Metallic (Cleanroom Recovery)](https://commvault.com)**  
-
-  Cloud-native cyber resilience suite delivering automated on-demand clean-room recovery, continuous cyber readiness testing, and orchestrated workload restoration across hybrid clouds.
-
-
-
-- **[Zerto (A Hewlett Packard Enterprise Company)](https://zerto.com)**  
-
-  Continuous Data Protection (CDP) and disaster recovery platform offering journal-based point-in-time rewind to seconds before a ransomware attack with automated multi-VM orchestration.
-
-
-
-- **[Druva Data Resiliency Cloud](https://druva.com)**  
-
-  100% SaaS cyber recovery solution featuring curated ransomware recovery, automated clean snapshot identification, quarantined restore workflows, and cloud disaster recovery orchestration.
-
-
-
-- **[Dell PowerProtect Cyber Recovery](https://dell.com)**  
-
-  Automated cyber recovery vault and orchestration platform pairing an operational air gap with CyberSense AI corruption analytics and automated recovery runbooks.
-
-
-
-- **[Cutover](https://cutover.com)**  
-
-  Collaborative automated runbook and cyber recovery orchestration platform enabling enterprises to codify, rehearse, and execute complex multi-team IT and cyber incident recovery plans.
-
-
-
-- **[Semperis (Active Directory Forest Recovery)](https://semperis.com)**  
-
-  Automated identity cyber recovery platform reducing Active Directory forest restoration from days to minutes while stripping out hidden persistence backdoors.
-
-
-
-- **[Recovery Point Systems (Resilience & DRaaS)](https://recoverypoint.com)**  
-
-  Managed cyber resilience and Disaster Recovery as a Service (DRaaS) provider delivering isolated clean-room recovery environments, automated runbook testing, and hybrid failover.
+| Product | Description | Pricing | Free Tier Limit |
+| --- | --- | --- | --- |
+| **[Cohesity Automated Workflows & Cyber Recovery Runbooks](https://cohesity.com)** | Enterprise cyber recovery orchestration platform providing automated runbooks, clean-room isolation (RecoveryAgent), threat intelligence snapshot scanning, and one-click multi-tier workload restoration. | Starts at ~$29,100/yr (10 BETB DataProtect as a Service) | 30-day free trial (DPaaS / Data Cloud) |
+| **[Rubrik Security Cloud (Orchestrated Application Recovery)](https://rubrik.com)** | Zero-trust data security and cyber resilience platform featuring blueprint-driven recovery orchestration, preemptive clean recovery point identification, and isolated recovery environments. | Starts at ~$57,000/yr (avg. enterprise RSC contract) | Limited SaaS trial (M365/Google Workspace caps) & guided PoC |
+| **[Veeam Recovery Orchestrator](https://veeam.com)** | Automated disaster and cyber recovery orchestration engine offering one-click site failover, automated SureBackup clean-room malware verification, and dynamic compliance documentation. | Starts at ~$150–$250/workload/yr (Veeam Data Platform Premium) | 30-day free trial (full Data Platform Premium features) |
+| **[Commvault Cloud & Metallic (Cleanroom Recovery)](https://commvault.com)** | Cloud-native cyber resilience suite delivering automated on-demand clean-room recovery, continuous cyber readiness testing, and orchestrated workload restoration across hybrid clouds. | Starts at ~$58/TB/mo (base SaaS); ~$1,500+/TB/yr (Cleanroom Recovery) | 30-day free trial (Commvault Cloud SaaS, no CC required) |
+| **[Zerto (A Hewlett Packard Enterprise Company)](https://zerto.com)** | Continuous Data Protection (CDP) and disaster recovery platform offering journal-based point-in-time rewind to seconds before a ransomware attack with automated multi-VM orchestration. | Starts at ~$575–$750/VM/yr (base replication); ~$1,000+/VM/yr (Enterprise) | 14–15 day free trial (up to 15 VMs, full CDP & failover) |
+| **[Druva Data Resiliency Cloud](https://druva.com)** | 100% SaaS cyber recovery solution featuring curated ransomware recovery, automated clean snapshot identification, quarantined restore workflows, and cloud disaster recovery orchestration. | Starts at ~$8/user/mo (SaaS/endpoint); credit-based per TB/mo | 30-day free trial (cloud-native SaaS data protection) |
+| **[Dell PowerProtect Cyber Recovery](https://dell.com)** | Automated cyber recovery vault and orchestration platform pairing an operational air gap with CyberSense AI corruption analytics and automated recovery runbooks. | Starts at ~$25,000+/yr (cloud/vault deployment, quote-based) | Interactive virtual labs (Dell Demo Center) & free cyber assessment |
+| **[Cutover](https://cutover.com)** | Collaborative automated runbook and cyber recovery orchestration platform enabling enterprises to codify, rehearse, and execute complex multi-team IT and cyber incident recovery plans. | Starts at ~£59.99/governed user/mo (~$75/user/mo) | Limited execution-only user tier & AWS Resilience Funding Program |
+| **[Semperis (Active Directory Forest Recovery)](https://semperis.com)** | Automated identity cyber recovery platform reducing Active Directory forest restoration from days to minutes while stripping out hidden persistence backdoors. | Starts at ~$15,000+/yr (per-user / domain controller enterprise quote) | Free-forever community tools (Purple Knight & Forest Druid) |
+| **[Recovery Point Systems (Resilience & DRaaS)](https://recoverypoint.com)** | Managed cyber resilience and Disaster Recovery as a Service (DRaaS) provider delivering isolated clean-room recovery environments, automated runbook testing, and hybrid failover. | Starts at ~$2,500+/mo (managed DRaaS, scoped by RTO/RPO) | Guided architecture demo & custom DRaaS PoC |
 
 
 
