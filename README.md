@@ -63,117 +63,65 @@ The global automated cyber recovery and disaster recovery-as-a-service (DRaaS) m
 
 ## Open-Source GitHub Projects
 
-
-
-- **[Velero](https://github.com)**  
-
-  CNCF open-source Kubernetes backup, migration, and disaster recovery orchestration tool automating cluster resource and persistent volume restoration across cloud providers.
-
-
-
-- **[RamenDR](https://github.com)**  
-
-  Kubernetes-native open-source disaster recovery orchestrator automating multi-cluster application failover, volume replication (Ceph/VolSync), and failback workflows.
-
-
-
-- **[VolSync](https://github.com)**  
-
-  Asynchronous open-source persistent volume replication operator for Kubernetes supporting Restic, Rclone, and Rsync movers for automated cross-cluster cyber recovery.
-
-
-
-- **[OpenTofu](https://github.com)**  
-
-  Open-source Infrastructure-as-Code (IaC) orchestration engine enabling deterministic, automated clean-room infrastructure provisioning and bare-metal/cloud rebuilding after a cyber incident.
-
-
-
-- **[Ansible & AWX](https://github.com)**  
-
+- **[Ansible & AWX](https://github.com/ansible/ansible)** [![GitHub stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
   Industry-standard open-source IT automation engine and web UI widely used to codify, schedule, and execute idempotent cyber recovery runbooks across servers, networks, and cloud APIs.
 
-
-
-- **[Rundeck (Community Edition)](https://github.com)**  
-
-  Open-source runbook automation and incident operations platform allowing teams to build self-service, auditable recovery workflows with RBAC and approval gates.
-
-
-
-- **[StackStorm](https://github.com)**  
-
-  Event-driven open-source automation platform ("IFTTT for Ops") that triggers automated isolation, snapshot validation, and multi-step recovery workflows from security alerts.
-
-
-
-- **[Proxmox Backup Server](https://github.com)**  
-
-  Enterprise open-source backup and recovery platform offering live-restore capabilities, remote datastore synchronization, client-side encryption, and automated verification jobs.
-
-
-
-- **[Rear (Relax-and-Recover)](https://github.com)**  
-
-  Leading open-source Linux disaster recovery and bare-metal system migration framework creating bootable rescue images to automatically partition, format, and restore servers.
-
-
-
-- **[Clonezilla & DRBL](https://github.com)**  
-
-  Open-source bare-metal disk imaging and multicast deployment suite enabling rapid mass-reimaging of compromised workstations and servers from known-good golden images.
-
-
-
-- **[FOG Project](https://github.com)**  
-
-  Open-source network computer cloning and management platform automating PXE-boot OS re-imaging and endpoint recovery at scale following ransomware outbreaks.
-
-
-
-- **[Restic](https://github.com)**  
-
+- **[Restic](https://github.com/restic/restic)** [![GitHub stars](https://img.shields.io/github/stars/restic/restic?style=social&color=white)](https://github.com/restic/restic/stargazers)  
   Fast, end-to-end encrypted, deduplicating open-source backup and restore CLI supporting point-in-time snapshot mounting (`restic mount`) for clean-room forensic inspection before recovery.
 
+- **[OpenTofu](https://github.com/opentofu/opentofu)** [![GitHub stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers)  
+  Open-source Infrastructure-as-Code (IaC) orchestration engine enabling deterministic, automated clean-room infrastructure provisioning and bare-metal/cloud rebuilding after a cyber incident.
 
-
-- **[Kopia](https://github.com)**  
-
-  Cross-platform open-source snapshot and recovery tool offering policy-driven retention, encrypted S3/GCS repositories, and instant snapshot mounting for rapid file and volume restoration.
-
-
-
-- **[Barman & pgBackRest](https://github.com)**  
-
-  Battle-tested open-source PostgreSQL disaster recovery engines automating Point-In-Time Recovery (PITR) to the exact second prior to data corruption or ransomware encryption.
-
-
-
-- **[OpenZFS & Syncoid](https://github.com)**  
-
-  Open-source copy-on-write storage and snapshot orchestration toolset enabling instant sub-second rollback (`zfs rollback`) and automated cross-site failover replication.
-
-
-
-- **[Temporal](https://github.com)**  
-
+- **[Temporal](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   Open-source durable execution workflow engine ideal for building fault-tolerant, stateful cyber recovery orchestrators that survive transient infrastructure failures mid-recovery.
 
+- **[Kopia](https://github.com/kopia/kopia)** [![GitHub stars](https://img.shields.io/github/stars/kopia/kopia?style=social&color=white)](https://github.com/kopia/kopia/stargazers)  
+  Cross-platform open-source snapshot and recovery tool offering policy-driven retention, encrypted S3/GCS repositories, and instant snapshot mounting for rapid file and volume restoration.
 
+- **[BorgBackup](https://github.com/borgbackup/borg)** [![GitHub stars](https://img.shields.io/github/stars/borgbackup/borg?style=social&color=white)](https://github.com/borgbackup/borg/stargazers)  
+  Deduplicating, authenticated, and encrypted open-source backup archiver supporting FUSE-mountable point-in-time snapshots for rapid clean-room verification and file-level recovery.
+
+- **[OpenZFS & Syncoid](https://github.com/openzfs/zfs)** [![GitHub stars](https://img.shields.io/github/stars/openzfs/zfs?style=social&color=white)](https://github.com/openzfs/zfs/stargazers)  
+  Open-source copy-on-write storage and snapshot orchestration toolset enabling instant sub-second rollback (`zfs rollback`) and automated cross-site failover replication.
+
+- **[Velero](https://github.com/vmware-tanzu/velero)** [![GitHub stars](https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white)](https://github.com/vmware-tanzu/velero/stargazers)  
+  CNCF open-source Kubernetes backup, migration, and disaster recovery orchestration tool automating cluster resource and persistent volume restoration across cloud providers.
+
+- **[StackStorm](https://github.com/StackStorm/st2)** [![GitHub stars](https://img.shields.io/github/stars/StackStorm/st2?style=social&color=white)](https://github.com/StackStorm/st2/stargazers)  
+  Event-driven open-source automation platform ("IFTTT for Ops") that triggers automated isolation, snapshot validation, and multi-step recovery workflows from security alerts.
+
+- **[Rundeck (Community Edition)](https://github.com/rundeck/rundeck)** [![GitHub stars](https://img.shields.io/github/stars/rundeck/rundeck?style=social&color=white)](https://github.com/rundeck/rundeck/stargazers)  
+  Open-source runbook automation and incident operations platform allowing teams to build self-service, auditable recovery workflows with RBAC and approval gates.
+
+- **[Barman & pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
+  Battle-tested open-source PostgreSQL disaster recovery engines automating Point-In-Time Recovery (PITR) to the exact second prior to data corruption or ransomware encryption.
+
+- **[FOG Project](https://github.com/FOGProject/fogproject)** [![GitHub stars](https://img.shields.io/github/stars/FOGProject/fogproject?style=social&color=white)](https://github.com/FOGProject/fogproject/stargazers)  
+  Open-source network computer cloning and management platform automating PXE-boot OS re-imaging and endpoint recovery at scale following ransomware outbreaks.
+
+- **[Rear (Relax-and-Recover)](https://github.com/rear/rear)** [![GitHub stars](https://img.shields.io/github/stars/rear/rear?style=social&color=white)](https://github.com/rear/rear/stargazers)  
+  Leading open-source Linux disaster recovery and bare-metal system migration framework creating bootable rescue images to automatically partition, format, and restore servers.
+
+- **[VolSync](https://github.com/backube/volsync)** [![GitHub stars](https://img.shields.io/github/stars/backube/volsync?style=social&color=white)](https://github.com/backube/volsync/stargazers)  
+  Asynchronous open-source persistent volume replication operator for Kubernetes supporting Restic, Rclone, and Rsync movers for automated cross-cluster cyber recovery.
+
+- **[RamenDR](https://github.com/RamenDR/ramen)** [![GitHub stars](https://img.shields.io/github/stars/RamenDR/ramen?style=social&color=white)](https://github.com/RamenDR/ramen/stargazers)  
+  Kubernetes-native open-source disaster recovery orchestrator automating multi-cluster application failover, volume replication (Ceph/VolSync), and failback workflows.
+
+- **[Proxmox Backup Server](https://github.com/proxmox/proxmox-backup)** [![GitHub stars](https://img.shields.io/github/stars/proxmox/proxmox-backup?style=social&color=white)](https://github.com/proxmox/proxmox-backup/stargazers)  
+  Enterprise open-source backup and recovery platform offering live-restore capabilities, remote datastore synchronization, client-side encryption, and automated verification jobs.
+
+- **[Clonezilla & DRBL](https://github.com/stevenshiau/clonezilla)** [![GitHub stars](https://img.shields.io/github/stars/stevenshiau/clonezilla?style=social&color=white)](https://github.com/stevenshiau/clonezilla/stargazers)  
+  Open-source bare-metal disk imaging and multicast deployment suite enabling rapid mass-reimaging of compromised workstations and servers from known-good golden images.
 
 ### Additional Strong Open-Source Options
 
-
-
-- **[Shovel / Shuffle SOAR](https://github.com)** for visual security orchestration connecting SIEM/EDR containment alerts directly to automated recovery playbooks.
-
-- **[ClamAV & YARA](https://github.com)** for automated pre-recovery malware and IOC scanning of mounted backup snapshots inside clean-room staging zones.
-
-- **[Samba AD / FreeIPA Backup & Restore](https://github.com)** for open-source identity infrastructure replication and scripted domain recovery workflows.
-
-- **[Packer (HashiCorp)](https://github.com)** for building hardened, immutable golden machine and container images ready for rapid clean-room redeployment.
-
-- **[k8up](https://github.com)** for a Kubernetes backup operator built on Restic automating pre-backup application hooks and S3 restoration.
+- **[Packer (HashiCorp)](https://github.com/hashicorp/packer)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/packer?style=social&color=white)](https://github.com/hashicorp/packer/stargazers) for building hardened, immutable golden machine and container images ready for rapid clean-room redeployment.
+- **[ClamAV & YARA](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers) for automated pre-recovery malware and IOC scanning of mounted backup snapshots inside clean-room staging zones.
+- **[Kanister](https://github.com/kanisterio/kanister)** [![GitHub stars](https://img.shields.io/github/stars/kanisterio/kanister?style=social&color=white)](https://github.com/kanisterio/kanister/stargazers) for extensible, application-level data management and orchestrated backup/recovery workflows on Kubernetes.
+- **[Shuffle SOAR](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers) for visual security orchestration connecting SIEM/EDR containment alerts directly to automated recovery playbooks.
+- **[k8up](https://github.com/k8up-io/k8up)** [![GitHub stars](https://img.shields.io/github/stars/k8up-io/k8up?style=social&color=white)](https://github.com/k8up-io/k8up/stargazers) for a Kubernetes backup operator built on Restic automating pre-backup application hooks and S3 restoration.
+- **[FreeIPA / Samba AD Backup & Restore](https://github.com/freeipa/freeipa)** [![GitHub stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers) for open-source identity infrastructure replication and scripted domain recovery workflows.
 
 
 
