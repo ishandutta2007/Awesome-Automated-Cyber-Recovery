@@ -4,7 +4,7 @@
 
 # Awesome Automated Cyber Recovery
 
-## Top Automated Cyber Recovery & Ransomware Resilience Ecosystem
+## 🛡️ Top Automated Cyber Recovery & Ransomware Resilience Ecosystem
 
 **Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
 *Focused on Automated Cyber Recovery Runbooks, Clean-Room Orchestration, Disaster Recovery as a Service (DRaaS), Infrastructure-as-Code Failover & Immutable Restore Workflows*  
@@ -18,7 +18,7 @@ This repository tracks leading **SaaS cyber resilience platforms** and **open-so
 
 Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites or GitHub repositories.
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [SaaS/Hosted Platforms](#saashosted-platforms)
@@ -28,11 +28,11 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global automated cyber recovery and disaster recovery-as-a-service (DRaaS) market is estimated at **$15B–$20B+** in 2026–2027, driven by rising ransomware frequency, strict regulatory resilience mandates (such as DORA and NIS2), and enterprise cloud migration. The sector is **moderately concentrated** at the enterprise tier—dominated by a handful of large data-resilience platforms (Dell, Veeam, Cohesity, Rubrik, Commvault, HPE/Zerto)—while remaining **fragmented** across specialized niches such as identity forest recovery, runbook orchestration, and Kubernetes-native open-source tooling.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ The global automated cyber recovery and disaster recovery-as-a-service (DRaaS) m
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[Ansible & AWX](https://github.com/ansible/ansible)** [![GitHub stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
   Industry-standard open-source IT automation engine and web UI widely used to codify, schedule, and execute idempotent cyber recovery runbooks across servers, networks, and cloud APIs.
@@ -102,7 +102,7 @@ The global automated cyber recovery and disaster recovery-as-a-service (DRaaS) m
 - **[Clonezilla & DRBL](https://github.com/stevenshiau/clonezilla)** [![GitHub stars](https://img.shields.io/github/stars/stevenshiau/clonezilla?style=social&color=white)](https://github.com/stevenshiau/clonezilla/stargazers)  
   Open-source bare-metal disk imaging and multicast deployment suite enabling rapid mass-reimaging of compromised workstations and servers from known-good golden images.
 
-### Additional Strong Open-Source Options
+### 🧰 Additional Strong Open-Source Options
 
 - **[Packer (HashiCorp)](https://github.com/hashicorp/packer)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/packer?style=social&color=white)](https://github.com/hashicorp/packer/stargazers) for building hardened, immutable golden machine and container images ready for rapid clean-room redeployment.
 - **[ClamAV & YARA](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers) for automated pre-recovery malware and IOC scanning of mounted backup snapshots inside clean-room staging zones.
@@ -117,7 +117,7 @@ The global automated cyber recovery and disaster recovery-as-a-service (DRaaS) m
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -135,7 +135,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
