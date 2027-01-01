@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Automated Cyber Recovery Banner" width="100%"/>
+</p>
+
 # Awesome Automated Cyber Recovery
 
 ## Top Automated Cyber Recovery & Ransomware Resilience Ecosystem
