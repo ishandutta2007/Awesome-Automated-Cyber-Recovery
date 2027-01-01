@@ -1,41 +1,25 @@
-# Awesome-Automated-Cyber-Recovery
+# Awesome Automated Cyber Recovery
 
-## Top Automated Cyber Recovery Ecosystem
+## Top Automated Cyber Recovery & Ransomware Resilience Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Automated Cyber Recovery Runbooks, Clean-Room Orchestration, Disaster Recovery Automation, Infrastructure-as-Code Failover & Immutable Restore Workflows*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Automated Cyber Recovery Runbooks, Clean-Room Orchestration, Disaster Recovery as a Service (DRaaS), Infrastructure-as-Code Failover & Immutable Restore Workflows*  
 **Last updated: January 2027**
 
+This repository tracks leading **SaaS cyber resilience platforms** and **open-source disaster recovery projects** for **Automated Cyber Recovery**. These tools orchestrate multi-tier application recovery runbooks, validate clean recovery points against malware and ransomware corruption, automate failover into isolated clean-room environments, rebuild infrastructure via Infrastructure-as-Code (IaC), and verify Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO) through non-disruptive recovery drills.
 
+**Enterprise SaaS Leaders** include Dell PowerProtect Cyber Recovery, Zerto (HPE), Veeam Recovery Orchestrator, Commvault Cloud & Metallic, Cohesity, Rubrik Security Cloud, Druva, Semperis, Cutover, and Recovery Point Systems.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Automated Cyber Recovery**. These tools orchestrate multi-tier application recovery runbooks, validate clean recovery points against malware and ransomware corruption, automate failover into isolated clean-room environments, rebuild infrastructure via Infrastructure-as-Code (IaC), and verify Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO) through non-disruptive recovery drills.
+**Open-Source Emphasis**: This list highlights active open-source projects for self-hosted cyber recovery, automated Kubernetes and cloud disaster recovery orchestration, declarative runbook execution, bare-metal/VM image restoration, and encrypted immutable snapshot recovery—ideal for cyber resilience architects, SREs, backup engineers, and incident response leads.
 
-
-
-**Examples** include Cohesity Automated Workflows and Cyber Recovery Runbooks, Rubrik Security Cloud, Veeam Recovery Orchestrator, Commvault Metallic, Zerto, Druva, Dell Cyber Recovery, Cutover, Semperis, and Recovery Point (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, automated Kubernetes and cloud disaster recovery orchestration, declarative runbook execution, bare-metal/VM image restoration, and encrypted snapshot recovery — ideal for cyber resilience architects, SREs, backup engineers, and disaster recovery leads.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites or GitHub repositories.
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [SaaS/Hosted Platforms](#saashosted-platforms)
-
 - [Open-Source GitHub Projects](#open-source-github-projects)
-
 - [How to Contribute](#how-to-contribute)
-
 - [Disclaimer](#disclaimer)
 
 
