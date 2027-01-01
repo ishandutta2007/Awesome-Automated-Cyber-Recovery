@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global automated cyber recovery and disaster recovery-as-a-service (DRaaS) market is estimated at **$15B–$20B+** in 2026–2027, driven by rising ransomware frequency, strict regulatory resilience mandates (such as DORA and NIS2), and enterprise cloud migration. The sector is **moderately concentrated** at the enterprise tier—dominated by a handful of large data-resilience platforms (Dell, Veeam, Cohesity, Rubrik, Commvault, HPE/Zerto)—while remaining **fragmented** across specialized niches such as identity forest recovery, runbook orchestration, and Kubernetes-native open-source tooling.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
